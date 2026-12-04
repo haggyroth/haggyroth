@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Kyle
 
-<!--
-**haggyroth/haggyroth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I come from operations and inventory work, and I'm self-taught in
+infrastructure and AI. I build tools for problems I find interesting
+or run into myself, often with AI coding tools like Claude Code.
 
-Here are some ideas to get you started:
+## Featured projects
+- [agent-indigo](https://github.com/haggyroth/agent-indigo): an AI agent that plays Pokémon LeafGreen
+- [nidozo](https://github.com/haggyroth/nidozo): LLM-vs-LLM Pokémon battles, tournaments, and Elo tracking
+- [palworld-coop-migrator](https://github.com/haggyroth/palworld-coop-migrator): moves co-op worlds to a dedicated server
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Also
+- Run a self-hosted homelab (Proxmox, Docker, Tailscale, Pi-hole)
+- Built Bud, an AI inventory assistant, for my job in cannabis retail
